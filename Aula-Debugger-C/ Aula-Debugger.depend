@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1787679466 source:c:\users\erikm\documents\dev\estudos-linguagem-c\ aula-debugger\main.c
+	<stdio.h>
+	<string.h>
+
