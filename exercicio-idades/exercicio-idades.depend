@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1788324202 source:c:\users\erikm\documents\dev\estudos-linguagem-c\exercicio-idades\main.c
+	<stdio.h>
+	<string.h>
+
