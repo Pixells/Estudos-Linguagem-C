@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1788325615 source:c:\users\erikm\documents\dev\estudos-linguagem-c\exercicio-baskara\main.c
+	<stdio.h>
+	<math.h>
+
