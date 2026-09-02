@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1788320907 source:c:\users\erikm\documents\dev\estudos-linguagem-c\exercicio-retangulo\main.c
+	<stdio.h>
+	<math.h>
+
